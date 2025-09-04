@@ -1,0 +1,8 @@
+
+    #cart {
+      display: none;
+      z-index: 999;
+    }
+    .fixed-bottom-btn {
+      z-index: 1000;
+    }
